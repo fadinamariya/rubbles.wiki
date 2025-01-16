@@ -1,1 +1,1 @@
-Welcome to the rubbles wiki!
+**Welcome** to the rubbles wiki!
